@@ -7,6 +7,7 @@
 
 [![Blog](https://img.shields.io/badge/블로그-디지털%20꿀팁%20연구소-FF5A4A?style=flat-square&logo=tistory&logoColor=white)](https://nam100205.tistory.com)
 [![PDF Tools](https://img.shields.io/badge/PDF%20Tools-무료%20%EC%9B%B9%20%EB%8F%84%EA%B5%AC-4CAF50?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://k5w97d6dgb-dot.github.io/pdf-tools/)
+[![Image Tools](https://img.shields.io/badge/Image%20Tools-이미지%20압축%20%C2%B7%20변환-00897B?style=flat-square&logo=image&logoColor=white)](https://k5w97d6dgb-dot.github.io/image-tools/)
 [![Client-Side](https://img.shields.io/badge/100%25%20Client--Side-%EC%84%9C%EB%B2%84%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-2196F3?style=flat-square&logo=javascript&logoColor=white)](#)
 [![Free](https://img.shields.io/badge/Free-언제나%20무료-00C853?style=flat-square&logo=heart&logoColor=white)](#)
 
@@ -26,6 +27,7 @@
 | 프로젝트 | 무엇을 하나요 | 링크 |
 | :--- | :--- | :--- |
 | **로컬 무료 PDF 웹 툴** | 서버 전송 없이 브라우저에서 바로 쓰는 PDF 합치기 · 분할 · 이미지 변환 도구 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/pdf-tools/) |
+| **로컬 무료 이미지 웹 툴** | 사진 용량 줄이기 · 리사이즈 · WebP·JPG·PNG 포맷 변환을 브라우저에서 바로 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-tools/) |
 | **티스토리 블로그 · 디지털 꿀팁 연구소** | 스마트폰 · PC · AI 실전 가이드 | [바로 가기 →](https://nam100205.tistory.com) |
 
 ### 📄 로컬 무료 PDF 웹 툴
@@ -34,6 +36,13 @@
 - **PDF 분할** — 필요한 페이지만 골라서 새 파일로
 - **이미지 변환** — PDF ↔ JPG·PNG 변환
 - **설치·회원가입 없음**, 파일이 서버로 업로드되지 않아 개인 문서도 안심
+
+### 🖼️ 로컬 무료 이미지 웹 툴
+
+- **용량 줄이기** — 품질 슬라이더로 JPG·WebP 압축, 전후 용량을 바로 비교
+- **리사이즈** — 가로·세로 픽셀 지정 또는 비율(%) 축소
+- **포맷 변환** — WebP · JPG · PNG, 여러 장을 한 번에 ZIP으로 저장
+- **외부 라이브러리 없음**, 파일이 브라우저를 떠나지 않아 사진도 안심
 
 ### ✍️ 티스토리 블로그 · 디지털 꿀팁 연구소
 
@@ -54,7 +63,6 @@
 
 ## 🚀 곧 추가될 웹 도구
 
-- 🖼️ 이미지 압축 · 크기 조절
 - 🔤 글자 수 · 바이트 계산기
 - 🔗 QR 코드 생성기
 - 🔐 비밀번호 생성기
