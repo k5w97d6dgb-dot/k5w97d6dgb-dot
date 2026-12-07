@@ -8,6 +8,7 @@
 [![Blog](https://img.shields.io/badge/블로그-디지털%20꿀팁%20연구소-FF5A4A?style=flat-square&logo=tistory&logoColor=white)](https://nam100205.tistory.com)
 [![PDF Tools](https://img.shields.io/badge/PDF%20Tools-무료%20%EC%9B%B9%20%EB%8F%84%EA%B5%AC-4CAF50?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://k5w97d6dgb-dot.github.io/pdf-tools/)
 [![Image Tools](https://img.shields.io/badge/Image%20Tools-이미지%20압축%20%C2%B7%20변환-00897B?style=flat-square&logo=image&logoColor=white)](https://k5w97d6dgb-dot.github.io/image-tools/)
+[![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![Client-Side](https://img.shields.io/badge/100%25%20Client--Side-%EC%84%9C%EB%B2%84%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-2196F3?style=flat-square&logo=javascript&logoColor=white)](#)
 [![Free](https://img.shields.io/badge/Free-언제나%20무료-00C853?style=flat-square&logo=heart&logoColor=white)](#)
 
@@ -28,6 +29,7 @@
 | :--- | :--- | :--- |
 | **로컬 무료 PDF 웹 툴** | 서버 전송 없이 브라우저에서 바로 쓰는 PDF 합치기 · 분할 · 이미지 변환 도구 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/pdf-tools/) |
 | **로컬 무료 이미지 웹 툴** | 사진 용량 줄이기 · 리사이즈 · WebP·JPG·PNG 포맷 변환을 브라우저에서 바로 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-tools/) |
+| **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **티스토리 블로그 · 디지털 꿀팁 연구소** | 스마트폰 · PC · AI 실전 가이드 | [바로 가기 →](https://nam100205.tistory.com) |
 
 ### 📄 로컬 무료 PDF 웹 툴
@@ -43,6 +45,14 @@
 - **리사이즈** — 가로·세로 픽셀 지정 또는 비율(%) 축소
 - **포맷 변환** — WebP · JPG · PNG, 여러 장을 한 번에 ZIP으로 저장
 - **외부 라이브러리 없음**, 파일이 브라우저를 떠나지 않아 사진도 안심
+
+### 🔤 로컬 무료 글자수·바이트 계산기
+
+- **글자수** — 공백 포함·제외, 단어 수, 줄 수를 입력과 동시에
+- **바이트** — NEIS(나이스) · UTF-8 · EUC-KR 기준을 나란히
+- **플랫폼 프리셋** — 자소서 · NEIS 세특 · 블로그 · 인스타그램 · 유튜브 제목 · 문자(SMS) 90B
+- **정확한 카운트** — 이모지·한글 조합을 사람이 보는 한 글자로
+- **외부 라이브러리 없음**, 입력한 글이 서버로 전송되지 않아 안심
 
 ### ✍️ 티스토리 블로그 · 디지털 꿀팁 연구소
 
@@ -63,7 +73,6 @@
 
 ## 🚀 곧 추가될 웹 도구
 
-- 🔤 글자 수 · 바이트 계산기
 - 🔗 QR 코드 생성기
 - 🔐 비밀번호 생성기
 
