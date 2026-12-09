@@ -10,6 +10,7 @@
 [![Image Tools](https://img.shields.io/badge/Image%20Tools-이미지%20압축%20%C2%B7%20변환-00897B?style=flat-square&logo=image&logoColor=white)](https://k5w97d6dgb-dot.github.io/image-tools/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
+[![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
 [![Client-Side](https://img.shields.io/badge/100%25%20Client--Side-%EC%84%9C%EB%B2%84%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-2196F3?style=flat-square&logo=javascript&logoColor=white)](#)
 [![Free](https://img.shields.io/badge/Free-언제나%20무료-00C853?style=flat-square&logo=heart&logoColor=white)](#)
 
@@ -32,6 +33,7 @@
 | **로컬 무료 이미지 웹 툴** | 사진 용량 줄이기 · 리사이즈 · WebP·JPG·PNG 포맷 변환을 브라우저에서 바로 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-tools/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
+| **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
 | **티스토리 블로그 · 디지털 꿀팁 연구소** | 스마트폰 · PC · AI 실전 가이드 | [바로 가기 →](https://nam100205.tistory.com) |
 
 ### 📄 로컬 무료 PDF 웹 툴
@@ -64,6 +66,14 @@
 - **SVG · PNG 저장** — 인쇄용 벡터와 바로 쓰는 이미지, Wi-Fi 안내 카드 인쇄
 - **외부 라이브러리 없음**, Wi-Fi 비밀번호가 서버로 전송되지 않아 안심
 
+### 🔐 로컬 무료 비밀번호 생성기
+
+- **비밀번호** — 8~64자, 대·소문자·숫자·특수문자 선택, 헷갈리는 문자 제외
+- **패스프레이즈 · PIN** — 외우기 쉬운 단어 조합, 기기 잠금용 숫자 PIN
+- **강도 분석** — 엔트로피(bit)와 추정 해독 시간, 흔한 패턴·반복·연속 감점
+- **암호학적 난수** — `crypto.getRandomValues`만 사용하고 값을 저장하지 않음
+- **외부 라이브러리 없음**, 비밀번호가 서버로 전송되지 않아 안심
+
 ### ✍️ 티스토리 블로그 · 디지털 꿀팁 연구소
 
 - 스마트폰 설정·저장공간·배터리 같은 생활 밀착 팁
@@ -83,7 +93,7 @@
 
 ## 🚀 곧 추가될 웹 도구
 
-- 🔐 비밀번호 생성기
+- 🧮 퍼센트 · 날짜(D-day) · 시급/연봉 실수령 계산기 모음
 
 알림을 켜 두시면 새 도구가 올라올 때 가장 먼저 보실 수 있어요. ⭐
 
