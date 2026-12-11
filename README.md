@@ -11,6 +11,7 @@
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
+[![Unit Calc](https://img.shields.io/badge/Unit%20Calc-퍼센트%20%C2%B7%20날짜%20%C2%B7%20급여-0891B2?style=flat-square)](https://k5w97d6dgb-dot.github.io/unit-calc/)
 [![Client-Side](https://img.shields.io/badge/100%25%20Client--Side-%EC%84%9C%EB%B2%84%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-2196F3?style=flat-square&logo=javascript&logoColor=white)](#)
 [![Free](https://img.shields.io/badge/Free-언제나%20무료-00C853?style=flat-square&logo=heart&logoColor=white)](#)
 
@@ -34,6 +35,7 @@
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
+| **로컬 무료 퍼센트·날짜·급여 계산기** | 전체의 X%·증감률·할인가, 두 날짜 사이 일수·D-day, 시급↔연봉 환산과 실수령 참고 추정 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/unit-calc/) |
 | **티스토리 블로그 · 디지털 꿀팁 연구소** | 스마트폰 · PC · AI 실전 가이드 | [바로 가기 →](https://nam100205.tistory.com) |
 
 ### 📄 로컬 무료 PDF 웹 툴
@@ -74,6 +76,14 @@
 - **암호학적 난수** — `crypto.getRandomValues`만 사용하고 값을 저장하지 않음
 - **외부 라이브러리 없음**, 비밀번호가 서버로 전송되지 않아 안심
 
+### 🧮 로컬 무료 퍼센트·날짜·급여 계산기
+
+- **퍼센트** — 전체의 X%, 값 변화율(증감률), 할인·할증 후 금액, A는 B의 몇 %
+- **날짜 · D-day** — 두 날짜 사이 일수(초일 포함 선택), 기준일 ±N일, 오늘 기준 D-day
+- **급여** — 시급↔일급↔주급↔월급↔연봉 환산(주휴수당 포함 선택), 공제율을 직접 조정하는 실수령 참고 추정
+- **기준 확인** — 2026년 최저임금 10,320원 프리셋, 월 환산 209시간 기준
+- **외부 라이브러리 없음**, 입력한 금액·날짜가 서버로 전송되지 않아 안심
+
 ### ✍️ 티스토리 블로그 · 디지털 꿀팁 연구소
 
 - 스마트폰 설정·저장공간·배터리 같은 생활 밀착 팁
@@ -93,7 +103,7 @@
 
 ## 🚀 곧 추가될 웹 도구
 
-- 🧮 퍼센트 · 날짜(D-day) · 시급/연봉 실수령 계산기 모음
+- ✂️ 이미지 자르기 · 회전 도구 (이미지 도구 후속)
 
 알림을 켜 두시면 새 도구가 올라올 때 가장 먼저 보실 수 있어요. ⭐
 
