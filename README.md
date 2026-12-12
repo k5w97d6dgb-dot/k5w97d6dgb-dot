@@ -12,6 +12,7 @@
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
 [![Unit Calc](https://img.shields.io/badge/Unit%20Calc-퍼센트%20%C2%B7%20날짜%20%C2%B7%20급여-0891B2?style=flat-square)](https://k5w97d6dgb-dot.github.io/unit-calc/)
+[![Unit Converter](https://img.shields.io/badge/Unit%20Converter-길이%20%C2%B7%20무게%20%C2%B7%20넓이-0F766E?style=flat-square)](https://k5w97d6dgb-dot.github.io/unit-converter/)
 [![Client-Side](https://img.shields.io/badge/100%25%20Client--Side-%EC%84%9C%EB%B2%84%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-2196F3?style=flat-square&logo=javascript&logoColor=white)](#)
 [![Free](https://img.shields.io/badge/Free-언제나%20무료-00C853?style=flat-square&logo=heart&logoColor=white)](#)
 
@@ -36,6 +37,7 @@
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
 | **로컬 무료 퍼센트·날짜·급여 계산기** | 전체의 X%·증감률·할인가, 두 날짜 사이 일수·D-day, 시급↔연봉 환산과 실수령 참고 추정 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/unit-calc/) |
+| **로컬 무료 단위 변환기** | 길이·무게·넓이(평)·온도·데이터 용량·속도 6종 단위 변환, 2진/10진 선택과 전체 단위 표 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/unit-converter/) |
 | **티스토리 블로그 · 디지털 꿀팁 연구소** | 스마트폰 · PC · AI 실전 가이드 | [바로 가기 →](https://nam100205.tistory.com) |
 
 ### 📄 로컬 무료 PDF 웹 툴
@@ -84,6 +86,14 @@
 - **기준 확인** — 2026년 최저임금 10,320원 프리셋, 월 환산 209시간 기준
 - **외부 라이브러리 없음**, 입력한 금액·날짜가 서버로 전송되지 않아 안심
 
+### ↔ 로컬 무료 단위 변환기
+
+- **길이 · 무게** — mm·cm·m·km·inch·ft·yd·mile, mg·g·kg·t·oz·lb·근(600g)
+- **넓이** — ㎡·평·ha·㎢·ft²·acre, 1평 = 400/121㎡(≈3.305785㎡) 기준
+- **온도** — 섭씨·화씨·켈빈, 0°C = 32°F = 273.15K
+- **데이터 · 속도** — B·KB·MB·GB·TB(2진 1,024 ↔ 10진 1,000), m/s·km/h·mph·knot
+- **외부 라이브러리 없음**, 입력한 값이 서버로 전송되지 않아 안심
+
 ### ✍️ 티스토리 블로그 · 디지털 꿀팁 연구소
 
 - 스마트폰 설정·저장공간·배터리 같은 생활 밀착 팁
@@ -104,6 +114,7 @@
 ## 🚀 곧 추가될 웹 도구
 
 - ✂️ 이미지 자르기 · 회전 도구 (이미지 도구 후속)
+- 🎲 로또 번호 생성기 (무작위 6/45, 여러 게임 한 번에)
 
 알림을 켜 두시면 새 도구가 올라올 때 가장 먼저 보실 수 있어요. ⭐
 
