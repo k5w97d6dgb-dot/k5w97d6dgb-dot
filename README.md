@@ -8,6 +8,7 @@
 [![Blog](https://img.shields.io/badge/블로그-디지털%20꿀팁%20연구소-FF5A4A?style=flat-square&logo=tistory&logoColor=white)](https://nam100205.tistory.com)
 [![PDF Tools](https://img.shields.io/badge/PDF%20Tools-무료%20%EC%9B%B9%20%EB%8F%84%EA%B5%AC-4CAF50?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://k5w97d6dgb-dot.github.io/pdf-tools/)
 [![Image Tools](https://img.shields.io/badge/Image%20Tools-이미지%20압축%20%C2%B7%20변환-00897B?style=flat-square&logo=image&logoColor=white)](https://k5w97d6dgb-dot.github.io/image-tools/)
+[![Image Crop](https://img.shields.io/badge/Image%20Crop-자르기%20%C2%B7%20회전%20%C2%B7%20반전-B45309?style=flat-square)](https://k5w97d6dgb-dot.github.io/image-crop/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
@@ -33,6 +34,7 @@
 | :--- | :--- | :--- |
 | **로컬 무료 PDF 웹 툴** | 서버 전송 없이 브라우저에서 바로 쓰는 PDF 합치기 · 분할 · 이미지 변환 도구 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/pdf-tools/) |
 | **로컬 무료 이미지 웹 툴** | 사진 용량 줄이기 · 리사이즈 · WebP·JPG·PNG 포맷 변환을 브라우저에서 바로 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-tools/) |
+| **로컬 무료 이미지 자르기 도구** | 사진 구도를 다시 잡는 자르기 · 90° 회전 · 좌우/상하 반전, PNG·JPG·WebP 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-crop/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
@@ -53,6 +55,13 @@
 - **리사이즈** — 가로·세로 픽셀 지정 또는 비율(%) 축소
 - **포맷 변환** — WebP · JPG · PNG, 여러 장을 한 번에 ZIP으로 저장
 - **외부 라이브러리 없음**, 파일이 브라우저를 떠나지 않아 사진도 안심
+
+### ✂️ 로컬 무료 이미지 자르기·회전 도구
+
+- **자르기** — 드래그로 영역 선택, 1:1 · 4:3 · 16:9 · 9:16 · 3:2 비율 잠금, X·Y·가로·세로 픽셀 지정
+- **회전 · 반전** — 왼쪽/오른쪽 90°, 좌우·상하 반전. 돌려도 선택 영역이 같은 사진 부분을 따라감
+- **저장** — PNG · JPG · WebP, 품질 10~100%, 예상 해상도·용량 표시
+- **외부 라이브러리 없음**, 사진이 브라우저를 떠나지 않아 안심
 
 ### 🔤 로컬 무료 글자수·바이트 계산기
 
@@ -113,8 +122,8 @@
 
 ## 🚀 곧 추가될 웹 도구
 
-- ✂️ 이미지 자르기 · 회전 도구 (이미지 도구 후속)
 - 🎲 로또 번호 생성기 (무작위 6/45, 여러 게임 한 번에)
+- 🔗 단축 링크 · UTM 빌더 (캠페인 링크 정리)
 
 알림을 켜 두시면 새 도구가 올라올 때 가장 먼저 보실 수 있어요. ⭐
 
