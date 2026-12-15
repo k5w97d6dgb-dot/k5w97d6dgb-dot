@@ -10,6 +10,7 @@
 [![Image Tools](https://img.shields.io/badge/Image%20Tools-이미지%20압축%20%C2%B7%20변환-00897B?style=flat-square&logo=image&logoColor=white)](https://k5w97d6dgb-dot.github.io/image-tools/)
 [![Image Crop](https://img.shields.io/badge/Image%20Crop-자르기%20%C2%B7%20회전%20%C2%B7%20반전-B45309?style=flat-square)](https://k5w97d6dgb-dot.github.io/image-crop/)
 [![Lotto Gen](https://img.shields.io/badge/Lotto%20Gen-로또%206%2F45%20번호-6D28D9?style=flat-square)](https://k5w97d6dgb-dot.github.io/lotto-gen/)
+[![UTM Builder](https://img.shields.io/badge/UTM%20Builder-캠페인%20링크%20%C2%B7%20파서-0E7490?style=flat-square)](https://k5w97d6dgb-dot.github.io/utm-builder/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
@@ -37,6 +38,7 @@
 | **로컬 무료 이미지 웹 툴** | 사진 용량 줄이기 · 리사이즈 · WebP·JPG·PNG 포맷 변환을 브라우저에서 바로 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-tools/) |
 | **로컬 무료 이미지 자르기 도구** | 사진 구도를 다시 잡는 자르기 · 90° 회전 · 좌우/상하 반전, PNG·JPG·WebP 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-crop/) |
 | **로컬 무료 로또 6/45 번호 생성기** | 1–45 중 6개를 암호학적 난수로 무작위 추첨, 1–10게임 · 포함수·제외수 · 보너스 번호 · 복사·TXT 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/lotto-gen/) |
+| **로컬 무료 UTM 링크 빌더** | utm_source·utm_medium·utm_campaign 등 UTM 5종과 채널 프리셋으로 캠페인 주소 생성, 이미 만든 UTM 주소 분해, 목록 TXT·CSV 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/utm-builder/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
@@ -72,6 +74,14 @@
 - **보너스 번호 · 조합 회피** — 본번호에 없는 보너스 1개, 게임 간 같은 조합이 나오면 다시 뽑기
 - **암호학적 난수** — `crypto.getRandomValues`와 rejection sampling만 사용, 예측·보장 기능 없음(1등 확률 1/8,145,060)
 - **복사 · 저장** — 게임별·전체 복사, `.txt` 저장. 외부 라이브러리 없음, 뽑은 번호가 서버로 전송되지 않아 안심
+
+### 🔗 로컬 무료 UTM 링크 빌더
+
+- **링크 만들기** — 기본 URL에 UTM 5종(소스·매체·캠페인·키워드·콘텐츠)을 붙여 캠페인 주소 완성, 기존 쿼리와 #해시 보존
+- **채널 프리셋** — 인스타그램 · 네이버 블로그 · 카카오톡 · 유튜브 · 뉴스레터 · QR 코드 등 8종
+- **UTM 파서** — 이미 만든 UTM 주소를 기본 URL · UTM 파라미터 · 일반 쿼리로 분해해 수정
+- **목록 · 저장** — 여러 캠페인 링크를 모아 개별 복사, `.txt` · `.csv` 저장
+- **외부 라이브러리 없음**, 입력한 주소가 서버로 전송되지 않아 안심
 
 ### 🔤 로컬 무료 글자수·바이트 계산기
 
@@ -132,7 +142,7 @@
 
 ## 🚀 곧 추가될 웹 도구
 
-- 🔗 단축 링크 · UTM 빌더 (캠페인 링크 정리)
+- 🔗 정적 페이지로 만들 수 있는 무료 도구를 계속 추가하고 있습니다
 
 알림을 켜 두시면 새 도구가 올라올 때 가장 먼저 보실 수 있어요. ⭐
 
