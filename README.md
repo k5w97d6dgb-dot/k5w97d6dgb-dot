@@ -9,6 +9,7 @@
 [![PDF Tools](https://img.shields.io/badge/PDF%20Tools-무료%20%EC%9B%B9%20%EB%8F%84%EA%B5%AC-4CAF50?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://k5w97d6dgb-dot.github.io/pdf-tools/)
 [![Image Tools](https://img.shields.io/badge/Image%20Tools-이미지%20압축%20%C2%B7%20변환-00897B?style=flat-square&logo=image&logoColor=white)](https://k5w97d6dgb-dot.github.io/image-tools/)
 [![Image Crop](https://img.shields.io/badge/Image%20Crop-자르기%20%C2%B7%20회전%20%C2%B7%20반전-B45309?style=flat-square)](https://k5w97d6dgb-dot.github.io/image-crop/)
+[![EXIF Cleaner](https://img.shields.io/badge/EXIF%20Cleaner-EXIF%C2%B7GPS%20%EC%82%AD%EC%A0%9C-0E7490?style=flat-square)](https://k5w97d6dgb-dot.github.io/exif-cleaner/)
 [![Lotto Gen](https://img.shields.io/badge/Lotto%20Gen-로또%206%2F45%20번호-6D28D9?style=flat-square)](https://k5w97d6dgb-dot.github.io/lotto-gen/)
 [![UTM Builder](https://img.shields.io/badge/UTM%20Builder-캠페인%20링크%20%C2%B7%20파서-0E7490?style=flat-square)](https://k5w97d6dgb-dot.github.io/utm-builder/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
@@ -38,6 +39,7 @@
 | **로컬 무료 PDF 웹 툴** | 서버 전송 없이 브라우저에서 바로 쓰는 PDF 합치기 · 분할 · 이미지 변환 도구 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/pdf-tools/) |
 | **로컬 무료 이미지 웹 툴** | 사진 용량 줄이기 · 리사이즈 · WebP·JPG·PNG 포맷 변환을 브라우저에서 바로 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-tools/) |
 | **로컬 무료 이미지 자르기 도구** | 사진 구도를 다시 잡는 자르기 · 90° 회전 · 좌우/상하 반전, PNG·JPG·WebP 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/image-crop/) |
+| **로컬 무료 사진 EXIF·GPS 정보 삭제기** | 사진에 숨은 EXIF·GPS 위치 정보를 확인하고 무손실로 삭제, 저장 전 재검사로 남은 0건 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/exif-cleaner/) |
 | **로컬 무료 로또 6/45 번호 생성기** | 1–45 중 6개를 암호학적 난수로 무작위 추첨, 1–10게임 · 포함수·제외수 · 보너스 번호 · 복사·TXT 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/lotto-gen/) |
 | **로컬 무료 UTM 링크 빌더** | utm_source·utm_medium·utm_campaign 등 UTM 5종과 채널 프리셋으로 캠페인 주소 생성, 이미 만든 UTM 주소 분해, 목록 TXT·CSV 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/utm-builder/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
@@ -68,6 +70,15 @@
 - **회전 · 반전** — 왼쪽/오른쪽 90°, 좌우·상하 반전. 돌려도 선택 영역이 같은 사진 부분을 따라감
 - **저장** — PNG · JPG · WebP, 품질 10~100%, 출력 해상도·파일 크기 표시
 - **외부 라이브러리 없음**, 사진이 브라우저를 떠나지 않아 안심
+
+### 🧼 로컬 무료 사진 EXIF·GPS 정보 삭제기
+
+- **확인** — 제조사·모델·촬영 일시·방향(Orientation)·노출·조리개·ISO·GPS 위도/경도·고도, XMP·IPTC·PNG 텍스트까지
+- **무손실 삭제** — 픽셀 재인코딩 없이 JPEG(APP1 Exif/XMP·APP13·COM) · PNG(eXIf·tEXt·iTXt·zTXt·tIME) · WebP(EXIF·XMP, VP8X 플래그 갱신) 메타데이터 청크만 제거
+- **저장 전 자동 재검사** — 출력 파일을 다시 파싱해 남은 EXIF·메타데이터 0건일 때만 "완전 삭제 확인" 표시
+- **회전 보정(선택)** — EXIF Orientation 2~8 사진은 원할 때만 캔버스 방향 보정 후 저장
+- **스크린샷 안내** — 스크린샷에는 원래 EXIF가 거의 없다는 안내 포함
+- **외부 라이브러리 없음**, 사진이 서버로 전송되지 않아 안심
 
 ### 🎲 로컬 무료 로또 6/45 번호 생성기
 
