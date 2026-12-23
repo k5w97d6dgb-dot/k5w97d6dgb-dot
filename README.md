@@ -12,6 +12,7 @@
 [![EXIF Cleaner](https://img.shields.io/badge/EXIF%20Cleaner-EXIF%C2%B7GPS%20%EC%82%AD%EC%A0%9C-0E7490?style=flat-square)](https://k5w97d6dgb-dot.github.io/exif-cleaner/)
 [![Lotto Gen](https://img.shields.io/badge/Lotto%20Gen-로또%206%2F45%20번호-6D28D9?style=flat-square)](https://k5w97d6dgb-dot.github.io/lotto-gen/)
 [![UTM Builder](https://img.shields.io/badge/UTM%20Builder-캠페인%20링크%20%C2%B7%20파서-0E7490?style=flat-square)](https://k5w97d6dgb-dot.github.io/utm-builder/)
+[![Prompt Builder](https://img.shields.io/badge/Prompt%20Builder-프롬프트%20템플릿%20조합-4338CA?style=flat-square)](https://k5w97d6dgb-dot.github.io/prompt-builder/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
@@ -42,6 +43,7 @@
 | **로컬 무료 사진 EXIF·GPS 정보 삭제기** | 사진에 숨은 EXIF·GPS 위치 정보를 확인하고 무손실로 삭제, 저장 전 재검사로 남은 0건 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/exif-cleaner/) |
 | **로컬 무료 로또 6/45 번호 생성기** | 1–45 중 6개를 암호학적 난수로 무작위 추첨, 1–10게임 · 포함수·제외수 · 보너스 번호 · 복사·TXT 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/lotto-gen/) |
 | **로컬 무료 UTM 링크 빌더** | utm_source·utm_medium·utm_campaign 등 UTM 5종과 채널 프리셋으로 캠페인 주소 생성, 이미 만든 UTM 주소 분해, 목록 TXT·CSV 저장 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/utm-builder/) |
+| **로컬 무료 규칙 기반 프롬프트 생성기** | 목적 12종·톤·출력 형식을 골라 프롬프트 문장을 조합, 100% 브라우저 처리 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/prompt-builder/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
@@ -95,6 +97,14 @@
 - **UTM 파서** — 이미 만든 UTM 주소를 기본 URL · UTM 파라미터 · 일반 쿼리로 분해해 수정
 - **목록 · 저장** — 여러 캠페인 링크를 모아 개별 복사, `.txt` · `.csv` 저장
 - **외부 라이브러리 없음**, 입력한 주소가 서버로 전송되지 않아 안심
+
+### 📝 로컬 무료 규칙 기반 프롬프트 생성기
+
+- **목적별 템플릿 12종** — 블로그 글쓰기 · 업무 이메일 · 요약 요청 프롬프트 템플릿 · 문장 교정·윤문 · 코드 설명·리뷰 · 아이디어 브레인스토밍 · 번역·톤 조정 · 회의록 정리 · 학습 개념 설명 · 비교표 작성 · 자기소개서·면접 답변 · 마케팅·SNS 문구
+- **톤 5종 · 출력 형식 5종** — 친근함·공식적·간결함·설득적·전문적, 문단·글머리표·표·단계별 가이드·체크리스트
+- **규칙 기반 템플릿 조합** — 외부 AI 호출 없이 미리 정해 둔 템플릿에 입력을 끼워 넣어 프롬프트 문장을 조합
+- **복사 · TXT 저장** — 빈 필수 입력은 조합을 중단하고 안내, 전체 복사 버튼과 `.txt` 다운로드
+- **외부 라이브러리 없음**, 입력한 내용이 서버로 전송되지 않아 안심
 
 ### 🔤 로컬 무료 글자수·바이트 계산기
 
