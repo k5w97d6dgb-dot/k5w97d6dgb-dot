@@ -16,6 +16,7 @@
 [![JSON Formatter](https://img.shields.io/badge/JSON%20Formatter-JSON%20%EC%A0%95%EB%A0%AC%20%C2%B7%20%EA%B2%80%EC%A6%9D-0EA5E9?style=flat-square)](https://k5w97d6dgb-dot.github.io/json-formatter/)
 [![Text Diff](https://img.shields.io/badge/Text%20Diff-%ED%85%8D%EC%8A%A4%ED%8A%B8%20%EB%B9%84%EA%B5%90%20%C2%B7%20Diff%20Checker-2563EB?style=flat-square)](https://k5w97d6dgb-dot.github.io/text-diff/)
 [![Base64 URL Codec](https://img.shields.io/badge/Base64%20URL%20Codec-Base64%20%C2%B7%20URL%20%EC%BD%94%EB%8D%B1-6366F1?style=flat-square)](https://k5w97d6dgb-dot.github.io/base64-url-codec/)
+[![Timestamp Converter](https://img.shields.io/badge/Timestamp%20Converter-%EC%9C%A0%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84%20%C2%B7%20JWT%20exp-0284C7?style=flat-square)](https://k5w97d6dgb-dot.github.io/timestamp-converter/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
@@ -138,6 +139,14 @@
 - **오류 진단** — 잘못된 문자·길이·패딩·깨진 UTF-8·`%HH`의 정확한 줄·칸·원인과 표준↔URL 문자표 혼용 힌트
 - **보조 기능** — 이중 인코딩(`%25XX`) 경고, UTF-8 헥사 미리보기, 크기 변화율, 복사 · ⇅ 교체 · TXT 저장
 - **외부 라이브러리 없음**, 입력한 내용이 서버로 전송되지 않아 안심
+
+### ⏱️ 로컬 무료 유닉스 타임스탬프 변환기
+
+- **타임스탬프 → 날짜** — 자동 판별(10자리 이하 초 · 13자리 밀리초) · 수동 전환 · JWT exp 전용(10자리 초만) · 11–12자리 모호 오류
+- **출력** — UTC ISO 8601 · KST ISO 8601 · 한국어 형식 · 상대 시간, 밀리초 3자리까지
+- **날짜 → 타임스탬프** — KST/UTC 기준, 초(10자리)·밀리초(13자리)·ISO 8601 동시 출력
+- **경계 안내** — 2147483647초(2038년 문제) · 초/밀리초 상한 · 실시간 현재 타임스탬프(일시정지 가능)
+- **외부 라이브러리 없음**, 입력한 값이 서버로 전송되지 않아 안심
 
 ### 🔤 로컬 무료 글자수·바이트 계산기
 
