@@ -50,6 +50,7 @@
 | **로컬 무료 JSON 포맷터·검증기** | JSON 정렬(2/4/탭)·압축·오류 줄·열·중복 키·큰 정수 경고·트리 보기, 100% 브라우저 처리 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/json-formatter/) |
 | **로컬 무료 텍스트 비교기·Diff Checker** | 두 텍스트의 줄·글자 단위 차이 비교, 나란히/합쳐 보기 · 한글 NFC 정규화 · CRLF→LF · Unified 복사 · .diff·.txt·HTML 리포트 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-diff/) |
 | **로컬 무료 Base64·URL 인코더·디코더** | Base64(RFC 4648)·Base64URL(JWT)·URL 인코딩을 브라우저에서 변환하고, 잘못된 문자·길이·패딩·UTF-8·%HH 오류의 정확한 위치와 원인 진단 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/base64-url-codec/) |
+| **로컬 무료 유닉스 타임스탬프 변환기** | 유닉스 타임스탬프를 초·밀리초·JWT exp 단위로 읽어 UTC·KST ISO 8601·한국어 형식·상대 시간으로 변환, 날짜 → 타임스탬프 역변환 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/timestamp-converter/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
