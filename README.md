@@ -17,6 +17,7 @@
 [![Text Diff](https://img.shields.io/badge/Text%20Diff-%ED%85%8D%EC%8A%A4%ED%8A%B8%20%EB%B9%84%EA%B5%90%20%C2%B7%20Diff%20Checker-2563EB?style=flat-square)](https://k5w97d6dgb-dot.github.io/text-diff/)
 [![Base64 URL Codec](https://img.shields.io/badge/Base64%20URL%20Codec-Base64%20%C2%B7%20URL%20%EC%BD%94%EB%8D%B1-6366F1?style=flat-square)](https://k5w97d6dgb-dot.github.io/base64-url-codec/)
 [![Timestamp Converter](https://img.shields.io/badge/Timestamp%20Converter-%EC%9C%A0%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84%20%C2%B7%20JWT%20exp-0284C7?style=flat-square)](https://k5w97d6dgb-dot.github.io/timestamp-converter/)
+[![Cron Explainer](https://img.shields.io/badge/Cron%20Explainer-%ED%81%AC%EB%A1%A0%20%ED%91%9C%ED%98%84%EC%8B%9D%20%C2%B7%20%EB%8B%A4%EC%9D%8C%20%EC%8B%A4%ED%96%89%20%EC%8B%9C%EA%B0%81-7C3AED?style=flat-square)](https://k5w97d6dgb-dot.github.io/cron-explainer/)
 [![Text Counter](https://img.shields.io/badge/Text%20Counter-글자수%20%C2%B7%20바이트-0D9488?style=flat-square&logo=googlesheets&logoColor=white)](https://k5w97d6dgb-dot.github.io/text-counter/)
 [![QR Maker](https://img.shields.io/badge/QR%20Maker-Wi--Fi%20%C2%B7%20URL-4F46E5?style=flat-square&logo=qr-code&logoColor=white)](https://k5w97d6dgb-dot.github.io/qr-maker/)
 [![Password Gen](https://img.shields.io/badge/Password%20Gen-비밀번호%20%C2%B7%20강도%20검사-7C3AED?style=flat-square&logo=keepassxc&logoColor=white)](https://k5w97d6dgb-dot.github.io/password-gen/)
@@ -52,6 +53,7 @@
 | **로컬 무료 텍스트 비교기·Diff Checker** | 두 텍스트의 줄·글자 단위 차이 비교, 나란히/합쳐 보기 · 한글 NFC 정규화 · CRLF→LF · Unified 복사 · .diff·.txt·HTML 리포트 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-diff/) |
 | **로컬 무료 Base64·URL 인코더·디코더** | Base64(RFC 4648)·Base64URL(JWT)·URL 인코딩을 브라우저에서 변환하고, 잘못된 문자·길이·패딩·UTF-8·%HH 오류의 정확한 위치와 원인 진단 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/base64-url-codec/) |
 | **로컬 무료 유닉스 타임스탬프 변환기** | 유닉스 타임스탬프를 초·밀리초·JWT exp 단위로 읽어 UTC·KST ISO 8601·한국어 형식·상대 시간으로 변환, 날짜 → 타임스탬프 역변환 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/timestamp-converter/) |
+| **로컬 무료 크론 표현식 해석기** | 표준 5필드 크론 표현식을 한국어로 풀고 KST 고정 기준 다음 실행 시각 10회를 UTC와 나란히 계산, 일·요일 OR 경고·8년 탐색 상한 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/cron-explainer/) |
 | **로컬 무료 글자수·바이트 계산기** | 공백 포함·제외 글자수, NEIS·UTF-8·EUC-KR 바이트, 플랫폼별 제한 미리보기 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/text-counter/) |
 | **로컬 무료 QR 메이커** | Wi-Fi·URL·텍스트·연락처 QR을 브라우저에서 만들고 SVG·PNG 저장, 인쇄용 안내 카드 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/qr-maker/) |
 | **로컬 무료 비밀번호 생성기** | 암호학적 난수로 비밀번호·패스프레이즈·PIN 생성, 엔트로피와 추정 해독 시간으로 강도 확인 | [바로 가기 →](https://k5w97d6dgb-dot.github.io/password-gen/) |
@@ -147,6 +149,14 @@
 - **날짜 → 타임스탬프** — KST/UTC 기준, 초(10자리)·밀리초(13자리)·ISO 8601 동시 출력
 - **경계 안내** — 2147483647초(2038년 문제) · 초/밀리초 상한 · 실시간 현재 타임스탬프(일시정지 가능)
 - **외부 라이브러리 없음**, 입력한 값이 서버로 전송되지 않아 안심
+
+### ⏰ 로컬 무료 크론 표현식 해석기
+
+- **표준 5필드 해석** — 분(0–59) 시(0–23) 일(1–31) 월(1–12, JAN–DEC) 요일(0–7, SUN–SAT), 영문 이름은 단일 값만 대소문자 무관
+- **다음 실행 시각 10회** — KST(Asia/Seoul) 고정 기준 시각부터 KST·UTC를 나란히, 행별 복사·전체 복사·TXT 저장
+- **일·요일 OR 경고** — 두 필드 모두 *가 없을 때만 OR, */2 같은 스텝은 AND로 계산하며 경고 배지·상자로 안내
+- **5필드만 해석** — 6필드·7필드·@daily 별칭·Quartz 기호는 이유와 5필드 대체 예시 안내, 8년 탐색 상한
+- **외부 라이브러리 없음**, 입력한 표현식이 서버로 전송되지 않아 안심
 
 ### 🔤 로컬 무료 글자수·바이트 계산기
 
